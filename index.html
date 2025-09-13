@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glossy Touch</title>
+    <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+
+    <div class="background">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <header>
+ 
+        <nav class="container">
+            <div class="nav">
+                <div class="logo">Glossy Touch</div>
+                
+                <ul class="nav-link">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="About.html">About</a></li>
+                    <li><a href="Service.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger"><i class="fa-solid fa-bars"></i></div>
+            </div>
+         </nav>
+    </header>
+
+    <section class="Hero">
+        <div class="hero-container">
+            <div class="hero-image">
+                <img src="./templatemo-futuristic-girl.jpg" alt="picture is not availabe">
+            </div>
+            <div class="hero-content">
+                <h1>Welcome to the future</h1>
+                <p>Experience cutting-edge glass morphism design that brings depth and elegance to modern web interfaces. <br>
+                     Clean,<br>
+                     translucent, and beautifully interactive.
+                </p>
+                <button class="cta-btn">Learn More</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-container">
+        <div class="features">
+                <div class="feature-card">
+                    <h4 class="icon">✨</h4>
+                    <h3>Modern Design</h3>
+                    <p>Beautiful glass morphism effects with backdrop blur <br>
+                     and translucent elements that create depth and visual hierarchy.
+                    </p>
+                </div>
+                <div class="feature-card">
+                     <h4 class="icon-identifier">⚡</h4>
+                    <h3>Fast Performance</h3>
+                    <p>Optimized animations and effects that maintain smooth <br>
+                        60fps performance across all modern browsers and devices.
+                    </p>
+                </div>
+                <div class="feature-card">
+                     <h4 class="icon-identifier">📱</h4>
+                    <h3>Responsive</h3>
+                    <p>Fully responsive design that adapts <br>
+                         beautifully to any screen size, from mobile phones to desktop displays.
+                    </p>
+                </div>
+                <div class="feature-card">
+                     <h4 class="icon-identifier">🎨</h4>
+                    <h3>Interactive UI</h3>
+                    <p>Engaging hover effects, smooth transitions, <br>
+                         and micro-animations that create delightful user experiences.
+                    </p>
+                </div>
+                <div class="feature-card">
+                     <h4 class="icon-identifier">🔒</h4>
+                    <h3>Secure & Safe</h3>
+                    <p>Built with modern security standards and best practices to <br>
+                         ensure your data and user privacy are protected.
+                    </p>
+                </div>
+                <div class="feature-card">
+                     <h4 class="icon-identifier">🚀</h4>
+                    <h3>Easy Integration</h3>
+                    <p>Simple to implement and customize for any project with clean, <br>
+                         well-documented code and flexible components.
+                    </p>
+                </div>
+        </div>
+    </section>
+
+ <section class="last-features">
+    <div class="turn-display">
+         <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">XML Sitemap</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </div>
+       <hr>
+
+       <footer>
+            <p>&copy; 2025 Glossy Touch. All right reserved</p>
+       </footer>
+
+ </section>
+
+
+     <script src="style.js">
+
+
+        // const scroll = document.querySelector('.nav');
+        // scroll.addEventListener("scroll", () => style.backgroundPosition
+        // = `center  ${scrollY /5}px`{
+            
+        // })
+            const scrollY = window.scrollY;
+            window.addEventListener("scrollY", () => {
+            document.querySelector(".nav").style.backgroundPosition = `center ${scrollY / 5}px`;
+
+
+        
+        })
+     </script>
+</body>
+</html>
